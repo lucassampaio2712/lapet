@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>La Pet Home - Luxo e Cuidado Pet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee2b5b",
+                        "gold": "#D4AF37",
+                        "nude": "#f5ece5",
+                        "luxury-black": "#1b0d11",
+                        "background-light": "#fcf8f9",
+                        "background-dark": "#221015",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-style {
+            font-family: 'Manrope', serif; /* Using Manrope but with specific weight/tracking for elegance */
+            letter-spacing: -0.02em;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-luxury-black dark:text-white transition-colors duration-300">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-nude dark:border-white/10">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="text-primary size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M39.998 12.236C39.9944 12.2537 39.9875 12.2845 39.9748 12.3294C39.9436 12.4399 39.8949 12.5741 39.8346 12.7175C39.8168 12.7597 39.7989 12.8007 39.7813 12.8398C38.5103 13.7113 35.9788 14.9393 33.7095 15.4811C30.9875 16.131 27.6413 16.5217 24 16.5217C20.3587 16.5217 17.0125 16.131 14.2905 15.4811C12.0012 14.9346 9.44505 13.6897 8.18538 12.8168C8.17384 12.7925 8.16216 12.767 8.15052 12.7408C8.09919 12.6249 8.05721 12.5114 8.02977 12.411C8.00356 12.3152 8.00039 12.2667 8.00004 12.2612C8.00004 12.261 8 12.2607 8.00004 12.2612C8.00004 12.2359 8.0104 11.9233 8.68485 11.3686C9.34546 10.8254 10.4222 10.2469 11.9291 9.72276C14.9242 8.68098 19.1919 8 24 8C28.8081 8 33.0758 8.68098 36.0709 9.72276C37.5778 10.2469 38.6545 10.8254 39.3151 11.3686C39.9006 11.8501 39.9857 12.1489 39.998 12.236ZM4.95178 15.2312L21.4543 41.6973C22.6288 43.5809 25.3712 43.5809 26.5457 41.6973L43.0534 15.223C43.0709 15.1948 43.0878 15.1662 43.104 15.1371L41.3563 14.1648C43.104 15.1371 43.1038 15.1374 43.104 15.1371L43.1051 15.135L43.1065 15.1325L43.1101 15.1261L43.1199 15.1082C43.1276 15.094 43.1377 15.0754 43.1497 15.0527C43.1738 15.0075 43.2062 14.9455 43.244 14.8701C43.319 14.7208 43.4196 14.511 43.5217 14.2683C43.6901 13.8679 44 13.0689 44 12.2609C44 10.5573 43.003 9.22254 41.8558 8.2791C40.6947 7.32427 39.1354 6.55361 37.385 5.94477C33.8654 4.72057 29.133 4 24 4C18.867 4 14.1346 4.72057 10.615 5.94478C8.86463 6.55361 7.30529 7.32428 6.14419 8.27911C4.99695 9.22255 3.99999 10.5573 3.99999 12.2609C3.99999 13.1275 4.29264 13.9078 4.49321 14.3607C4.60375 14.6102 4.71348 14.8196 4.79687 14.9689C4.83898 15.0444 4.87547 15.1065 4.9035 15.1529C4.91754 15.1762 4.92954 15.1957 4.93916 15.2111L4.94662 15.223L4.95178 15.2312ZM35.9868 18.996L24 38.22L12.0131 18.996C12.4661 19.1391 12.9179 19.2658 13.3617 19.3718C16.4281 20.1039 20.0901 20.5217 24 20.5217C27.9099 20.5217 31.5719 20.1039 34.6383 19.3718C35.082 19.2658 35.5339 19.1391 35.9868 18.996Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-luxury-black dark:text-white">La Pet</span>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Início</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#servicos">Serviços</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#diferenciais">Diferenciais</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#depoimentos">Depoimentos</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#contato">Contato</a>
+</nav>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-primary/20 transition-all">
+                Agendar Agora
+            </button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative bg-nude dark:bg-background-dark py-12 px-6">
+<div class="max-w-[1200px] mx-auto grid md:grid-cols-2 items-center gap-12 min-h-[600px]">
+<div class="flex flex-col gap-6 z-10">
+<span class="inline-block px-4 py-1.5 bg-white/50 dark:bg-white/10 rounded-full text-xs font-bold tracking-widest uppercase text-luxury-black dark:text-nude w-fit">Boutique &amp; Clínica</span>
+<h1 class="text-5xl md:text-6xl font-extrabold leading-[1.1] text-luxury-black dark:text-white serif-style">
+                    Cuidado veterinário e estética pet com <span class="text-primary italic">amor e excelência</span>
+</h1>
+<p class="text-lg text-luxury-black/70 dark:text-nude/70 max-w-lg leading-relaxed">
+                    Onde seu filho de quatro patas é tratado como realeza. Um ambiente projetado para o conforto dele e a sua tranquilidade.
+                </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="flex items-center gap-2 bg-gold hover:bg-gold/90 text-luxury-black font-bold px-8 py-4 rounded-lg shadow-xl shadow-gold/20 transition-all">
+<span class="material-symbols-outlined">chat</span>
+                        Agendar via WhatsApp
+                    </button>
+<button class="bg-white hover:bg-white/90 border border-nude text-luxury-black font-bold px-8 py-4 rounded-lg transition-all">
+                        Conheça o Espaço
+                    </button>
+</div>
+</div>
+<div class="relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl group">
+<div class="absolute inset-0 bg-gradient-to-t from-luxury-black/40 to-transparent"></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Golden Retriever well-groomed in a luxury spa setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBW0g0IUHn8_2--7n2kXbutvpSVniNjo1NY5k3BxuqsGNMVsgZ7-J3fblDRPj4oFa50TBSPmH99mmMfttObrHwnt2A5o8p_rpQOQ6_hQSUta7YZyayP02cveXj60CC-rmByZ_OyN5qzRdLhIjc1iL05uja1UZwD_vG9kzkwfTGFxO-_zazMZiDj6vHZPhrnp5qFzqJqjwfZrbuUUAoCcrQxuV9H4A2TZh_AvJOhefiPHqxBIEHb4QpXlhZ9I_XjWPtps--WKmyP8L_Q");'></div>
+<div class="absolute bottom-6 left-6 right-6 p-4 bg-white/10 backdrop-blur-md rounded-xl border border-white/20">
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-nude bg-center bg-cover" data-alt="Customer avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB1dlNLjgh88yw_5Pfa_ynA9U8OFxFdFGKErvO85q1ZBOowfm-WQ21hiwmmAg7DzHlcV9KEUockJ4Hf3aY6M2cDwJ0se1ml7DYPpj_AJC_1yJfL1l6X7XWqaA5YS29o0fTxyOzKoVig34FkRMS0ce8gazDOP8AlupAmETwziROTQx6u7F07sGOqIZ32cpWhf8LC3as4Sc25u_ar3HezYDN2mSG1uSpCyFnKxEpRreTVLo3p6GVOX6LgcwP0lQxAw8LyTphPSfr-a6-T')"></div>
+<div class="w-8 h-8 rounded-full border-2 border-nude bg-center bg-cover" data-alt="Customer avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2igkWgz1nby22vznNEl9S9-9s1TC4NtZwXD3EzQe-zUTtjg6a22COI3FR6cTppU2qHCBNGKttxCCrmD9B287dYDaAtjiROqXAk5bqW2zQdgSgKtbL9l0Ef52n7h7-mtl6OKa-1hbd-gndmfMw9kwb_5JJgN87qW4IsDFJt9iUg2OO5urua_6uJNDdKAtK2FjWYnsS3WX29kwToDMfvfglt5i7NhbBT0iFfcXB62PQNXn98EOswd1364prQCFpGoN-t9bIud6PwJ9-')"></div>
+</div>
+<p class="text-white text-xs font-medium">Mais de 500 pets cuidados este mês</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Diferenciais -->
+<section class="py-24 px-6 bg-background-light dark:bg-background-dark" id="diferenciais">
+<div class="max-w-[1200px] mx-auto text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-extrabold mb-4">Por que escolher a La Pet?</h2>
+<p class="text-luxury-black/60 dark:text-nude/60">Excelência em cada detalhe para o conforto do seu pet.</p>
+</div>
+<div class="max-w-[1200px] mx-auto grid md:grid-cols-3 gap-8">
+<div class="group p-10 rounded-2xl bg-white dark:bg-white/5 border border-nude dark:border-white/10 hover:border-gold transition-all duration-300 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-nude dark:bg-white/10 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="font-size: 32px">favorite</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Atendimento Personalizado</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 leading-relaxed">Cuidado único para as necessidades específicas do seu filho de quatro patas, respeitando seu tempo e personalidade.</p>
+</div>
+<div class="group p-10 rounded-2xl bg-white dark:bg-white/5 border border-nude dark:border-white/10 hover:border-gold transition-all duration-300 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-nude dark:bg-white/10 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="font-size: 32px">eco</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Ambiente Stress-Free</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 leading-relaxed">Espaço planejado com aromaterapia e isolamento acústico para garantir tranquilidade durante toda a visita.</p>
+</div>
+<div class="group p-10 rounded-2xl bg-white dark:bg-white/5 border border-nude dark:border-white/10 hover:border-gold transition-all duration-300 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-nude dark:bg-white/10 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="font-size: 32px">stethoscope</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Equipe Especializada</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 leading-relaxed">Profissionais apaixonados e constantemente atualizados com o que há de mais moderno na medicina veterinária.</p>
+</div>
+</div>
+</section>
+<!-- Serviços Premium -->
+<section class="py-24 px-6 bg-nude/30 dark:bg-white/5" id="servicos">
+<div class="max-w-[1200px] mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-3xl md:text-4xl font-extrabold mb-4">Nossos Serviços Premium</h2>
+<p class="text-luxury-black/60 dark:text-nude/60">Combinamos alta tecnologia médica com estética de luxo para proporcionar o melhor para o seu companheiro.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all" href="#">Ver Todos os Serviços <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-background-dark rounded-2xl overflow-hidden shadow-xl border border-nude dark:border-white/10 group">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern veterinary exam room with clean equipment" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD_IBWMq7b5B2zAQxxhnXFBmPAmEh4rIhFR89zOUm8YSTwsUOZm6opYzpzt6Lg8aBktYVSs3MGNCha5QotsDFlBXBXLXR8BnSrnTVULT0Z2vdmpY7lSNhyJF_bwjGuFDLgWe0Nipx_bwwUqZ06WvAt15dCfgT2a5av57qbYPt_9kpVDZ7_7FEdbo5ExeAwIuZynD4D2dk6GwweEMVW58pkUXw6YSh95wSGmoSOoMQb4Wg2qV1iznn-5knVzxWIrh9pnK5sUMAx8ejsQ");'></div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-2">Clínica Veterinária</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 mb-6 line-clamp-2">Medicina de ponta, exames precisos e especialistas dedicados à saúde preventiva e curativa.</p>
+<a class="inline-flex items-center text-primary font-bold group-hover:underline" href="#">Saiba Mais <span class="material-symbols-outlined ml-1 text-sm">open_in_new</span></a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-background-dark rounded-2xl overflow-hidden shadow-xl border border-nude dark:border-white/10 group">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110" data-alt="Dog receiving professional grooming with bubbles" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAE3BJF0THSJribSmOcNFWf9OnDPDCReWqxyQP6p5__Q2QqEnqq2aT2IJBpiSGSJMDXd-iIuyLZBQ9M-WrUFb87xS3FkD9OiFk-Wk4VDlolQSzaT3Noi7LOj2nJK1Jc2G2407sCjKe0Tkg5ZVx9pFykQMlkLOn9nROj8RbdMSVywOjg6t4Ig6CKLnuLKu-wi3hBnrIPznnEhUrgHOhuUBZgMyUYvYiohqqMtvBrbc2Jz5T38F87ILTywE12q5tiREAG56sEQqj1_bhX");'></div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-2">Banho e Tosa Premium</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 mb-6 line-clamp-2">Estética pet sofisticada com produtos de alta linha, hidratação profunda e tosa artística.</p>
+<a class="inline-flex items-center text-primary font-bold group-hover:underline" href="#">Saiba Mais <span class="material-symbols-outlined ml-1 text-sm">open_in_new</span></a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white dark:bg-background-dark rounded-2xl overflow-hidden shadow-xl border border-nude dark:border-white/10 group">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110" data-alt="Shelves with high-end pet products and organic treats" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALwTl_T5f4k3TViKcTuopkEwbqOe4iFpBe9w1irfHBWQqhzD1VSB-2-cQls-Ay0_IJELSwGFNEMyYZU2TzyiJ5FF51wKrVp2Y-Y18JL3XOEc_HbBTrWkcuNgfhTDydoJ-bgxAi0PgoUOsCCYOZsMZ9upgEU998rgUMycpudEZ4vWvGit26wSJ8aN_0-cZukMM9U2gnZHrYEYRsMb8Qvp5ELvgjjUneeFR1_29BIElN0JAqxfMrlXy5qjYdfqBcXr9MPY4hT8eSW1Ij");'></div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-2">Pet Shop Curadoria</h3>
+<p class="text-luxury-black/60 dark:text-nude/60 mb-6 line-clamp-2">Acessórios exclusivos, brinquedos educativos e alimentação super premium selecionada.</p>
+<a class="inline-flex items-center text-primary font-bold group-hover:underline" href="#">Saiba Mais <span class="material-symbols-outlined ml-1 text-sm">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Depoimentos -->
+<section class="py-24 px-6 bg-white dark:bg-background-dark overflow-hidden" id="depoimentos">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-16">
+<span class="text-primary font-bold uppercase tracking-widest text-xs">Testemunhos</span>
+<h2 class="text-3xl md:text-4xl font-extrabold mt-2 serif-style">O Que Dizem os Tutores</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-nude/40 dark:bg-white/5 p-8 rounded-3xl relative">
+<div class="flex text-gold mb-4">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg italic text-luxury-black dark:text-white mb-6 leading-relaxed">
+                        "A La Pet é maravilhosa! Tratam minhas filhas como princesas. Nunca vi um pet shop com tanto cuidado e carinho em SP."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-cover bg-center" data-alt="Client Portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBU6frTV4ndIEbpJLCs8XBXSyIW7ofPyE312stgp1YfeyqibGxOcgckj17Lb3_DRqrYgx4AaCTuraHxpnQMUtUvQ9xeKQ58lkIrFM3m5tszY3HuEIvyhDAysJBWRefFKPEYRlCLUeGEbAb8dzIskV2oJfxBhJUwsgvcvV4-3NZa7N2_iBt8_D2yPjKfOfWp1xq9f9fZKCFo-iC-8Cngxn0-yprSHKnzqUmsqNhA2ptUc0tyWxC3qExRBXaaxu882KTdf-AKfYRUsCpS')"></div>
+<div>
+<p class="font-bold">Mariana Silva</p>
+<p class="text-xs opacity-60">Mãe da Luna e Mel</p>
+</div>
+</div>
+</div>
+<div class="bg-nude/40 dark:bg-white/5 p-8 rounded-3xl relative">
+<div class="flex text-gold mb-4">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg italic text-luxury-black dark:text-white mb-6 leading-relaxed">
+                        "Atendimento veterinário impecável. Trouxe o Max em uma emergência e fui super bem amparado. Estrutura de primeiro mundo."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-cover bg-center" data-alt="Client Portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCU3uVSXC980ZV12tkjkLS49-L2TvmrSOD1F4rOWfzVmLyhNObKcWLi6AiBBZJfjTyKj-gERDyuQv5AXpNDmHdQVEAzErogEdAry-Ngg2zgaUeT5I8O4v8oZwaqb6qOvvfIBw3Sr_JueZl5YtZdeicYijxNmmp8AlxxhciLCJGSCC460uk5CoYDihzwTmPn0cuLN5M7bVLdCZwruf1reJhP7yIFuSvt-NXgCi6u6xnowtTvZUgdrdRcrgNUFKi34CL8bqPwCsRhPPBV')"></div>
+<div>
+<p class="font-bold">Ricardo Alencar</p>
+<p class="text-xs opacity-60">Pai do Max</p>
+</div>
+</div>
+</div>
+<div class="bg-nude/40 dark:bg-white/5 p-8 rounded-3xl relative">
+<div class="flex text-gold mb-4">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg italic text-luxury-black dark:text-white mb-6 leading-relaxed">
+                        "A tosa é simplesmente perfeita! Meu Poodle sai parecendo um ursinho e o perfume que usam dura dias. Super recomendo!"
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-cover bg-center" data-alt="Client Portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcM10f9iZXc4m6J1HNhs9l76K5fpQ7ZQs3yEOwlTBKNodblG641cNjfk5AL6i5tgRYm6rm8WndHNkgklM0UafQmNljZS0bZHEQX6Jvtt2abWVDKcVegknoxUzqvOp7TUe7p5w3VogoIe0bhk9jZKqVFOupkrTzHYSY7-9Q1oYEoDmyHTDxHfpUePohdc_p3aeXCXhosaY2veXOYpdG90UXkHvS22ejU9XmHXyJBjP9GtZ0HUrDWHczrw8JlwHgy2IhXArCehjzd2eq')"></div>
+<div>
+<p class="font-bold">Beatriz Costa</p>
+<p class="text-xs opacity-60">Mãe do Ted</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-20 px-6">
+<div class="max-w-[1200px] mx-auto rounded-[2rem] overflow-hidden relative bg-luxury-black min-h-[400px] flex items-center">
+<div class="absolute inset-0 opacity-40 grayscale group overflow-hidden">
+<div class="w-full h-full bg-center bg-cover scale-110" data-alt="Close up of a happy puppy face" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgUPyZAvKSEAdX3qjuQne3DuRTh3SpN9kANHDf0Y9_zQ2eGL2mJDF6DDDzC4ilRmBF1iOtNaKCDlX4iXnxJmxD-e_5ZCjNVtCdXErCZWrJ9JVVyWtiFYCtSM-dFTUv1PKrxNjypoyqGC0oHXzBJy5fcFh4v4Q0BINIqRG9zXJ5iCGq8zsqyKVIGS_w3X86nV3y6nyMJvf4_OGZGNK5Aw8A2zoXYD5Pagbgwd-39kvSwrc-W-6V2-0UETLjXn2_Ho0_kElKEbxQtUXx");'></div>
+</div>
+<div class="relative z-10 px-12 py-16 md:w-2/3">
+<h2 class="text-white text-4xl md:text-5xl font-black mb-6 serif-style">Seu pet merece ser tratado como realeza.</h2>
+<p class="text-white/80 text-lg mb-8 max-w-lg">Reserve agora um momento de cuidado e sofisticação para o seu melhor amigo. Atendimento personalizado em Vila Uberabinha.</p>
+<button class="bg-primary hover:bg-primary/90 text-white font-bold px-10 py-5 rounded-full shadow-2xl shadow-primary/30 transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">calendar_month</span>
+                    Agendar Agora via WhatsApp
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-nude dark:bg-background-dark pt-20 pb-10 px-6" id="contato">
+<div class="max-w-[1200px] mx-auto grid md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-2 md:col-span-1 flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<div class="text-primary size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="text-xl font-extrabold tracking-tight">La Pet</span>
+</div>
+<p class="opacity-70 leading-relaxed">Referência em estética e saúde pet de luxo em São Paulo. Onde o amor se transforma em cuidado especializado.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white dark:bg-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 18px">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white dark:bg-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 18px">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6">Links Rápidos</h4>
+<nav class="flex flex-col gap-4 opacity-70">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#servicos">Nossos Serviços</a>
+<a class="hover:text-primary transition-colors" href="#diferenciais">Diferenciais</a>
+<a class="hover:text-primary transition-colors" href="#depoimentos">Depoimentos</a>
+<a class="hover:text-primary transition-colors" href="#">Blog Pet</a>
+</nav>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6">Contato</h4>
+<div class="flex flex-col gap-4 opacity-70">
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">phone</span> (11) 99999-9999</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">mail</span> contato@lapet.com.br</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">schedule</span> Seg-Sex: 8h às 19h</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">schedule</span> Sáb: 8h às 14h</p>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6">Localização</h4>
+<p class="opacity-70 mb-4 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary shrink-0">location_on</span>
+                    Rua das Rosas, 123<br/>Vila Uberabinha, Moema<br/>São Paulo - SP
+                </p>
+<div class="w-full h-32 rounded-xl bg-gray-200 dark:bg-white/5 overflow-hidden border border-nude dark:border-white/10 shadow-sm" data-location="São Paulo" style="https://lh3.googleusercontent.com/aida-public/AB6AXuAj_Cmn77DRUXZpvP9-vcMJLNePK_ujfDzD8VEnVlvq-rKWjGf-QvKSlhYOd_b75YDAXdsYMHZkuXDKsGVCd8BZ2FamPa6y2v3C9bzIyxCKqYo6Zn4wgDbfpW86e9vkv1FSsIQRwvvqifkPRxH3mfRo1D2-lH7iuZ3vz-yE2aLiPbZCdmToxxe-_UlTqSSFiMWIYK2iz6ShWG9ryPJT347naVk0Tn_nxanDofrx8vFom2RRAbQGnHpWCc6pddW_gNpYPA9On0qo-Gpy">
+<div class="w-full h-full bg-center bg-cover grayscale opacity-60" data-alt="Abstract map of Moema neighborhood" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYXdL9PlzbyJfS2ktORnz5lyG9bWq_glFWnCAc3Amnjy978yDTKrbMuvzn7byzbHjPZExKAqlAXJlMdEpE2zFkoRyA5psmOcqbu8ZGzZ09N547wAB967Zs8QuLNX0-UCxvO15PhyKmFJ9QXW33S9Skb6ovOTaijI0Vt2u8L-BeKJiVPld9TogdyAVZweZQbrkXfAmkFYqtwhhHxruMP2aZFukakPproQIhRSBIdnLtK1116c2r1z3YFD9pSp4W-HRF3mEfDPxmL5rL')"></div>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto pt-10 border-t border-luxury-black/10 dark:border-white/10 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-4 opacity-50 text-sm">
+<p>© 2024 La Pet Clínica Veterinária e Boutique. Todos os direitos reservados.</p>
+<div class="flex gap-6">
+<a href="#">Privacidade</a>
+<a href="#">Termos de Uso</a>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217s.231.001.332.005c.109.004.258-.041.404.311.144.354.491 1.2.535 1.288.044.089.072.191.014.305-.058.114-.087.19-.173.29-.087.1-.183.224-.261.304-.087.087-.177.181-.077.352.1.172.446.735.96 1.192.662.588 1.22.771 1.393.857.173.086.274.072.376-.044.101-.116.433-.506.549-.68.116-.174.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"></path>
+</svg>
+</a>
+</body></html>
